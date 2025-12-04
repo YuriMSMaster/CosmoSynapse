@@ -1,0 +1,13 @@
+## Pages
+- [- CosmoSynapse](/dashboard): No description available
+- [- CosmoSynapse](/login): No description available
+- [- CosmoSynapse Public](/publicnote): No description available
+- [Analytics - CosmoSynapse](/analytics): No description available
+- [Buscar - CosmoSynapse](/searchnotes): No description available
+- [Configurações - CosmoSynapse](/settings): No description available
+- [Conquistas - CosmoSynapse](/achievements): No description available
+- [Criar Nota - CosmoSynapse](/notecreation): No description available
+- [Flashcards - CosmoSynapse](/flashcards): No description available
+- [Mapa Mental - CosmoSynapse](/mindmap): No description available
+- [Relatórios - CosmoSynapse](/reportgenerator): No description available
+- [Revisão - CosmoSynapse](/studyreview): No description available
